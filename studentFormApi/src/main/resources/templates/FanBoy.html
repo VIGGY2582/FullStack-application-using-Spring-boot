@@ -1,0 +1,28 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FanBoy</title>
+</head>
+<body>
+<center>
+<form action ="http://localhost:8080/fanboy"  method="post" target="result">
+    <label > Name : </label>
+    <input type = "text"  name = "name" required ><br>
+    <label> Email : </label>
+    <input type = "email" name ="email" required><br>
+    <label > Phone number : </label>
+    <input type = "tel" name ="phno" required ><br>
+    <input type = "submit" >
+</form>
+
+<h2> Fanboy List </h2>
+<iframe name = "result" src="http://localhost:8080/fanboy" width = "600" height ="400"></iframe>
+</center>
+</body>
+</html>
