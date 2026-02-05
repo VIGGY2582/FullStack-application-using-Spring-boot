@@ -1,0 +1,20 @@
+<!Doctype.html>
+<html>
+<head>
+    <title> Student Form </title>
+</head>
+<body>
+<form action ="http://localhost:8080/students"  method="post" target="result">
+    <label > Name : </label>
+    <input type = "text"  name = "name" required ><br>
+    <label > Department : </label>
+    <input type = "text" name ="dept" required ><br>
+    <input type = "submit" >
+</form>
+
+<h2> Students List </h2>
+<iframe name = "result" src="http://localhost:8080/students" width = "600" height ="400"></iframe>
+</body>
+</html>
+
+
